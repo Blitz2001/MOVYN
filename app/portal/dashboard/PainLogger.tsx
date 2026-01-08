@@ -21,7 +21,7 @@ export function PainLogger() {
             setNotes("");
             // Optional toast success could go here
         } else {
-            setMessage(res.message);
+            setMessage(res.message || "Failed to log pain.");
         }
         setLoading(false);
     };
